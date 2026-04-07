@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/bottom_logistics"
+        android:icon="@drawable/baseline_checklist_24"
+        android:title="Logistics" />
+
+    <item
+        android:id="@+id/bottom_dining"
+        android:icon="@drawable/baseline_dining_24"
+        android:title="Dining" />
+
+    <item
+        android:id="@+id/bottom_accommodations"
+        android:icon="@drawable/baseline_hotel_24"
+        android:title="Accommodations" />
+
+    <item
+        android:id="@+id/bottom_destinations"
+        android:icon="@drawable/baseline_location_on_24"
+        android:title="Destination" />
+
+    <item
+        android:id="@+id/bottom_travel"
+        android:icon="@drawable/baseline_people_24"
+        android:title="Travel"/>
+
+
+</menu>

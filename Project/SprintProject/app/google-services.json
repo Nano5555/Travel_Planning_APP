@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714198384638",
+    "project_id": "cs-2340-project-7d98d",
+    "storage_bucket": "cs-2340-project-7d98d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714198384638:android:59495fa98dd5c2d1858aaf",
+        "android_client_info": {
+          "package_name": "com.example.sprintproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMIokFvMZA-mMRiVXlPVmJEWo--OdiyXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

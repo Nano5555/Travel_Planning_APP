@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-mergeDebugResources-4:\\layout\\welcome_screen.xml",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\welcome_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-mergeDebugResources-4:\\layout\\activity_dining_establishments_screen.xml",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_dining_establishments_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-mergeDebugResources-4:\\layout\\activity_accommodations.xml",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_accommodations.xml"
+    },
+    {
+        "merged": "com.example.sprintproject.app-mergeDebugResources-4:/layout/activity_logistics_screen.xml",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_logistics_screen.xml"
+    },
+    {
+        "merged": "com.example.sprintproject.app-mergeDebugResources-4:/layout/activity_dining_establishments_screen.xml",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_dining_establishments_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-mergeDebugResources-4:\\layout\\activity_destination_screen.xml",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_destination_screen.xml"
+    },
+    {
+        "merged": "com.example.sprintproject.app-mergeDebugResources-4:/layout/activity_accommodations.xml",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_accommodations.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-mergeDebugResources-4:\\layout\\activity_logistics_screen.xml",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_logistics_screen.xml"
+    },
+    {
+        "merged": "com.example.sprintproject.app-mergeDebugResources-4:/layout/activity_destination_screen.xml",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_destination_screen.xml"
+    },
+    {
+        "merged": "com.example.sprintproject.app-mergeDebugResources-4:/layout/activity_travel_community.xml",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_travel_community.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-mergeDebugResources-4:\\layout\\activity_travel_community.xml",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_travel_community.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-mergeDebugResources-4:\\layout\\login_screen.xml",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\login_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-mergeDebugResources-4:\\layout\\create_account_screen.xml",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\create_account_screen.xml"
+    }
+]

@@ -1,0 +1,206 @@
+[
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_dining_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_dining_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_people_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_people_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_rounded_edges_rectangle.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\rounded_edges_rectangle.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_person_pin_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_person_pin_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_edit_note_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_edit_note_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_button.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\button.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_bottom_background.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\bottom_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_activity_destination_screen.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_destination_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_activity_logistics_screen.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_logistics_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_activity_travel_community.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_travel_community.xml"
+    },
+    {
+        "merged": "com.example.sprintproject.app-merged_res-5:/layout_activity_logistics_screen.xml.flat",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_logistics_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_activity_dining_establishments_screen.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_dining_establishments_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_logo.png.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\logo.png"
+    },
+    {
+        "merged": "com.example.sprintproject.app-merged_res-5:/layout_activity_travel_community.xml.flat",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_travel_community.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.sprintproject.app-merged_res-5:/layout_activity_dining_establishments_screen.xml.flat",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_dining_establishments_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_activity_accommodations.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_accommodations.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_collaborator_item.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\collaborator_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_location_on_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_location_on_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_create_account_screen.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\create_account_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_login_screen.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\login_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_sendthing.png.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\sendthing.png"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\anim_slide_out_left.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\anim\\slide_out_left.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_search_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_search_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_hotel_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_hotel_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_welcome_screen.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\welcome_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_settings_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_settings_24.xml"
+    },
+    {
+        "merged": "com.example.sprintproject.app-merged_res-5:/layout_activity_accommodations.xml.flat",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_accommodations.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\menu_bottom_menu.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\menu\\bottom_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_checklist_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_checklist_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_item_selector.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\item_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.sprintproject.app-merged_res-5:/layout_activity_destination_screen.xml.flat",
+        "source": "com.example.sprintproject.app-main-7:/layout/activity_destination_screen.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_home_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_home_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\anim\\slide_in_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\drawable_baseline_group_add_24.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\drawable\\baseline_group_add_24.xml"
+    },
+    {
+        "merged": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-merged_res-5:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\sanyo\\.gradle\\daemon\\8.2\\com.example.sprintproject.app-main-7:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    }
+]

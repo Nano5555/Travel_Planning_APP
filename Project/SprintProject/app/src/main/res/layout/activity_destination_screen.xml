@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".view.DestinationActivity">
+
+    <data>
+        <variable
+            name="DestinationScreenViewModel"
+            type="com.example.sprintproject.viewmodel.DestinationScreenViewModel" />
+    </data>
+
+
+    <ScrollView
+        android:id="@+id/ScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/destination_page"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            tools:context=".view.DestinationActivity"
+            android:background="@color/white">
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="15dp"
+                android:text="Destination"
+                android:textColor="@color/black"
+                android:textSize="45dp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <Button
+                android:id="@+id/LogTravelButton"
+                android:layout_width="250dp"
+                android:layout_height="50dp"
+                android:layout_below="@id/title"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="12dp"
+                app:backgroundTint="@null"
+                android:background="@drawable/button"
+                android:text="Log Travel"
+                android:textSize="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/title" />
+
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/logTravelField"
+                android:layout_width="400dp"
+                android:layout_height="250dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="12dp"
+                android:background="#e3f1fa"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/LogTravelButton">
+
+                <TextView
+                    android:id="@+id/TravelLocationText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:text="Travel Location:"
+                    android:textColor="@color/black"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <EditText
+                    android:id="@+id/TravelLocationEditText"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+
+                    android:background="@drawable/rounded_edges_rectangle"
+                    android:hint=" (Ex. Atlanta)"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/TravelLocationText" />
+
+                <TextView
+                    android:id="@+id/EstimatedStart"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    android:text="Estimated Start:"
+                    android:textColor="@color/black"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/TravelLocationEditText" />
+
+                <TextView
+                    android:id="@+id/EstimatedEnd"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="20dp"
+                    android:text="Estimated End:"
+                    android:textColor="@color/black"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/TravelLocationEditText" />
+
+                <Button
+                    android:id="@+id/EstimatedStartButton"
+                    style="?android:spinnerStyle"
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@color/white"
+                    android:text="@{DestinationScreenViewModel.startDate}"
+                    android:textColor="@color/black"
+                    app:backgroundTint="@color/white"
+                    app:layout_constraintEnd_toEndOf="@id/EstimatedStart"
+                    app:layout_constraintStart_toStartOf="@id/EstimatedStart"
+                    app:layout_constraintTop_toBottomOf="@id/EstimatedStart"
+
+                    />
+
+                <Button
+                    android:id="@+id/EstimatedEndButton"
+                    style="?android:spinnerStyle"
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@color/white"
+                    android:text="@{DestinationScreenViewModel.endDate}"
+                    android:textColor="@color/black"
+                    app:backgroundTint="@color/white"
+                    app:layout_constraintEnd_toEndOf="@id/EstimatedEnd"
+                    app:layout_constraintStart_toStartOf="@id/EstimatedEnd"
+                    app:layout_constraintTop_toBottomOf="@id/EstimatedEnd" />
+
+                <Button
+                    android:id="@+id/cancel_button"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="28dp"
+                    android:text="Cancel"
+                    app:backgroundTint="@null"
+                    android:background="@drawable/button"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="@id/EstimatedStartButton"
+                    app:layout_constraintTop_toBottomOf="@id/EstimatedStartButton" />
+
+                <Button
+                    android:id="@+id/submit_button"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="28dp"
+                    android:text="Submit"
+                    app:backgroundTint="@null"
+                    android:background="@drawable/button"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="@id/EstimatedEndButton"
+                    app:layout_constraintTop_toBottomOf="@id/EstimatedEndButton" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <Button
+                android:id="@+id/calculateVacationTimeButton"
+                android:layout_width="250dp"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:autoSizeTextType="uniform"
+                app:backgroundTint="@null"
+                android:background="@drawable/button"
+                android:text="Calculate Vacation Time"
+                android:textSize="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/logTravelField" />
+
+            <ListView
+                android:id="@+id/TravelLogDisplay"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:maxHeight="10dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/calculateVacationTimeResultField" />
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/calculateVacationTimeField"
+                android:layout_width="250dp"
+                android:layout_height="360dp"
+                android:layout_marginTop="12.5dp"
+                android:background="#e3f1fa"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/calculateVacationTimeButton">
+
+                <TextView
+                    android:id="@+id/startDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginStart="75dp"
+                    android:layout_marginTop="16dp"
+                    android:text="Start Date:"
+                    android:textColor="@color/black"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <Button
+                    android:id="@+id/startDateInput"
+                    style="?android:spinnerStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_below="@id/startDate"
+                    android:layout_marginLeft="50dp"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginRight="50dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@color/white"
+                    android:text="@{DestinationScreenViewModel.vacationStartDate}"
+                    android:textColor="@color/black"
+                    app:backgroundTint="@color/white"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/startDate" />
+
+                <TextView
+                    android:id="@+id/endDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="84dp"
+                    android:layout_marginTop="20dp"
+                    android:text="End Date:"
+                    android:textColor="@color/black"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/startDateInput" />
+
+                <TextView
+                    android:id="@+id/duration"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="88dp"
+                    android:text="Duration"
+                    android:textColor="@color/black"
+                    android:textSize="20dp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/endDateInput" />
+
+                <EditText
+                    android:id="@+id/durationInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="50dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="50dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@color/white"
+                    android:hint="Days"
+                    android:inputType="number"
+                    android:text="@{DestinationScreenViewModel.vacationDuration}"
+                    android:textAlignment="center"
+                    android:textColor="@color/black"
+                    app:backgroundTint="@color/white"
+                    app:layout_constraintEnd_toEndOf="@id/duration"
+                    app:layout_constraintHorizontal_bias="0.52"
+                    app:layout_constraintStart_toStartOf="@id/duration"
+
+                    app:layout_constraintTop_toBottomOf="@id/duration" />
+
+                <Button
+                    android:id="@+id/endDateInput"
+                    style="?android:spinnerStyle"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="50dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="50dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@color/white"
+                    android:text="@{DestinationScreenViewModel.vacationEndDate}"
+                    android:textColor="@color/black"
+                    app:backgroundTint="@color/white"
+                    app:layout_constraintEnd_toEndOf="@id/endDate"
+                    app:layout_constraintHorizontal_bias="0.531"
+                    app:layout_constraintStart_toStartOf="@id/endDate"
+                    app:layout_constraintTop_toBottomOf="@id/endDate" />
+
+                <Button
+                    android:id="@+id/submitTimeButton"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    app:backgroundTint="@null"
+                    android:background="@drawable/button"
+                    android:text="Submit"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="1.0" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/calculateVacationTimeResultField"
+                android:layout_width="220dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="16dp"
+                android:background="#e3f1fa"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.502"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/calculateVacationTimeField">
+
+                <TextView
+                    android:id="@+id/resultTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="Result:"
+                    android:textColor="@color/black"
+                    android:textSize="28dp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/numDays"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="52dp"
+                    android:text="@{DestinationScreenViewModel.vacationDuration}"
+                    android:textColor="@color/black"
+                    android:textSize="24dp"
+
+                    app:layout_constraintEnd_toEndOf="@id/resultTitle"
+                    app:layout_constraintStart_toStartOf="@id/resultTitle"
+                    app:layout_constraintTop_toTopOf="@id/resultTitle" />
+
+                <TextView
+                    android:id="@+id/days"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="30dp"
+                    android:text="days"
+                    android:textColor="@color/black"
+                    android:textSize="24dp"
+                    app:layout_constraintEnd_toEndOf="@id/numDays"
+                    app:layout_constraintStart_toStartOf="@id/numDays"
+                    app:layout_constraintTop_toTopOf="@id/numDays" />
+
+                <Button
+                    android:id="@+id/backButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="52dp"
+                    android:text="Back"
+                    android:textColor="@color/white"
+                    android:textSize="15dp"
+                    android:background="@drawable/button"
+                    app:backgroundTint="@null"
+                    app:layout_constraintEnd_toEndOf="@id/days"
+                    app:layout_constraintHorizontal_bias="0.513"
+                    app:layout_constraintStart_toStartOf="@id/days"
+                    app:layout_constraintTop_toTopOf="@id/days" />
+
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <com.google.android.material.bottomnavigation.BottomNavigationView
+                android:id="@+id/bottomNavigationView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="30dp"
+                android:background="@drawable/bottom_background"
+                android:elevation="2dp"
+                app:itemIconSize="30dp"
+                app:itemIconTint="@drawable/item_selector"
+                app:itemRippleColor="@android:color/transparent"
+                app:labelVisibilityMode="unlabeled"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:menu="@menu/bottom_menu" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>
+
+</layout>
